@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LESS Boutique · Catálogo</title>
+<meta name="description" content="Catálogo LESS Boutique: moda para damas y hombre. Pedidos por WhatsApp.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600;800&family=Bangers&family=Oswald:wght@500;700&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar" id="top">
+  <a href="#top" class="brand">
+    <img src="img/logo.png" alt="">
+    <span><b>LESS</b><small>BOUTIQUE</small></span>
+  </a>
+  <nav class="menu">
+    <a href="#look">Prueba el look</a>
+    <a href="#colecciones">Colecciones</a>
+    <a href="#catalogo" data-go="Damas">Damas</a>
+    <a href="#catalogo" data-go="Hombre">Hombre</a>
+    <a href="#comprar">Cómo comprar</a>
+  </nav>
+  <button class="bag-btn" id="bagBtn" aria-label="Ver mi pedido">
+    <svg viewBox="0 0 24 24"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+    <span class="bag-count" id="bagCount">0</span>
+  </button>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <img class="hero-logo" src="img/logo.png" alt="Logo LESS Boutique">
+    <h1>LESS</h1>
+    <p class="hero-sub">B O U T I Q U E</p>
+    <div class="divider"><span>✦</span></div>
+    <p class="hero-tag">Viste tu esencia</p>
+    <a href="#look" class="btn">Prueba el look</a>
+    <a href="#catalogo" class="btn ghost">Ver catálogo</a>
+  </div>
+</section>
+
+<section class="look" id="look">
+  <div class="look-top">
+    <div>
+      <h2>Prueba el look.</h2>
+      <p>Desliza entre las prendas y toca la del centro para ver los detalles.</p>
+    </div>
+    <div class="chips" id="lookChips">
+      <button class="chip active" data-cat="Todos">Todos</button>
+      <button class="chip" data-cat="Damas">Damas</button>
+      <button class="chip" data-cat="Hombre">Hombre</button>
+    </div>
+  </div>
+  <div class="look-wrap">
+    <div class="stage" id="stage">
+      <button class="nav prev" id="prev" aria-label="Anterior">‹</button>
+      <div class="track" id="track"></div>
+      <button class="nav next" id="next" aria-label="Siguiente">›</button>
+      <div class="dots" id="dots"></div>
+    </div>
+    <aside class="look-panel" id="lookPanel"></aside>
+  </div>
+</section>
+
+<section class="stands" id="colecciones">
+  <div class="section-head">
+    <h2>Colecciones</h2>
+    <p class="spaced">ELIGE TU UNIVERSO</p>
+  </div>
+  <div id="standsWrap"></div>
+</section>
+
+<section class="catalog" id="catalogo">
+  <div class="section-head">
+    <h2>Nuestra colección</h2>
+    <p class="spaced">ESTILO EN CADA DETALLE</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="chips" id="chips">
+      <button class="chip active" data-cat="Todos">Todos</button>
+      <button class="chip" data-cat="Damas">Damas</button>
+      <button class="chip" data-cat="Hombre">Hombre</button>
+    </div>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Buscar prenda…">
+      <select id="sort">
+        <option value="">Ordenar</option>
+        <option value="asc">Precio: menor a mayor</option>
+        <option value="desc">Precio: mayor a menor</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No encontramos prendas con esa búsqueda.</p>
+</section>
+
+<section class="how" id="comprar">
+  <div class="section-head">
+    <h2>Cómo comprar</h2>
+    <p class="spaced">MODA QUE TE ACOMPAÑA</p>
+  </div>
+  <div class="how-grid">
+    <div class="how-card"><div class="ico">💳</div><h3>Pago</h3><p>Transferencia o efectivo.</p></div>
+    <div class="how-card"><div class="ico">🚚</div><h3>Entrega</h3><p>Delivery o retiro en tienda.</p></div>
+    <div class="how-card"><div class="ico">🛍️</div><h3>Apartados</h3><p>Aceptamos apartados; condiciones a consultar.</p></div>
+    <div class="how-card"><div class="ico">⊘</div><h3>Devoluciones</h3><p>No se aceptan devoluciones por cambio de opinión.</p></div>
+  </div>
+  <div class="wa-box">
+    <p>Escríbenos por WhatsApp</p>
+    <a class="btn wa" href="https://wa.me/50575484877" target="_blank" rel="noopener">+505 7548 4877</a>
+    <a class="btn wa" href="https://wa.me/50557968687" target="_blank" rel="noopener">+505 5796 8687</a>
+  </div>
+</section>
+
+<footer class="foot">
+  <img src="img/logo.png" alt="">
+  <p><b>LESS</b> BOUTIQUE · Viste tu esencia</p>
+  <small>Precios en córdobas (C$). Sujetos a disponibilidad.</small>
+</footer>
+
+<!-- Detalle de producto -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-card">
+    <button class="close" data-close aria-label="Cerrar">×</button>
+    <div class="modal-img"><img id="mImg" alt=""></div>
+    <div class="modal-body">
+      <p class="m-cat" id="mCat"></p>
+      <h3 id="mName"></h3>
+      <p class="m-price" id="mPrice"></p>
+      <p class="m-label">Elige tu talla</p>
+      <div class="sizes" id="mSizes"></div>
+      <div class="m-actions">
+        <button class="btn" id="mAdd">Agregar al pedido</button>
+        <a class="btn wa" id="mWa" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      </div>
+      <p class="m-note">Pago por transferencia o efectivo · Delivery o retiro en tienda</p>
+    </div>
+  </div>
+</div>
+
+<!-- Bolsa / pedido -->
+<aside class="drawer" id="drawer" hidden>
+  <div class="drawer-card">
+    <div class="drawer-head">
+      <h3>Mi pedido</h3>
+      <button class="close" data-close aria-label="Cerrar">×</button>
+    </div>
+    <ul class="bag-list" id="bagList"></ul>
+    <div class="drawer-foot">
+      <div class="total"><span>Total</span><b id="bagTotal">C$0</b></div>
+      <a class="btn wa block" id="bagSend" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
+    </div>
+  </div>
+</aside>
+
+<a class="wa-float" href="https://wa.me/50575484877" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.7-.4Z"/></svg>
+</a>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
